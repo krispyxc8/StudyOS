@@ -3,7 +3,7 @@
 **A full-featured student productivity app built for Technion Computer Engineering students.**  
 Tracks homework, exams, and grades across all courses — with an AI tutor, Pomodoro timer, and automatic Outlook email scanning for new assignments.
 
-> Built from scratch in my first year at the Technion, as a real tool I use daily.
+> Built from scratch, as a real tool for my friends to use daily.
 
 ---
 
@@ -115,7 +115,7 @@ This is intentionally a single-file app — no npm, no webpack, no framework. Op
 
 ## Why I Built This
 
-As a first-year Computer Engineering student at the Technion, I was juggling 5 courses with homework posted across Moodle, WhatsApp groups, and email, with no unified place to track deadlines. I built StudyOS to solve that problem for myself — and kept adding features as I found more gaps: an AI tutor that knows my actual lecture notes, automatic email scanning for new assignments, and exam countdowns that connect directly to AI-powered study sessions.
+Some of my friends were constantly missing homework deadlines — assignments scattered across different platforms, no single place to track what's due, when, and for which course. I built StudyOS to fix that for them. What started as a simple deadline tracker kept growing as I found more gaps: an AI tutor that actually knows the course material, PDF upload for lecture notes, exam countdowns, and a focus timer — everything a student needs in one place.
 
 ---
 
